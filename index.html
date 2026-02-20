@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Haber</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SON DAKİKA -->
+<div class="ticker">
+  <div class="ticker-text">
+    SON DAKİKA: Ekonomide yeni düzenleme • Spor dünyasında flaş transfer • Teknoloji zirvesi başladı
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">GLOBAL HABER</div>
+  <nav>
+    <a href="#">Gündem</a>
+    <a href="#">Ekonomi</a>
+    <a href="#">Teknoloji</a>
+    <a href="#">Spor</a>
+    <a href="#">Video</a>
+  </nav>
+  <button onclick="toggleDark()">🌙</button>
+</header>
+
+<!-- MANŞET -->
+<section class="headline">
+  <img src="https://picsum.photos/1400/600?1">
+  <div class="headline-text">
+    <h1>Yapay Zeka Küresel Ekonomiyi Değiştiriyor</h1>
+    <p>Uzmanlara göre teknoloji yatırımları 2026’da zirve yapacak.</p>
+  </div>
+</section>
+
+<!-- ANA İÇERİK -->
+<div class="layout">
+
+  <main>
+
+    <section class="category-block">
+      <h2>GÜNDEM</h2>
+      <div class="news-grid" id="gundem"></div>
+    </section>
+
+    <section class="category-block">
+      <h2>EKONOMİ</h2>
+      <div class="news-grid" id="ekonomi"></div>
+    </section>
+
+    <section class="category-block">
+      <h2>TEKNOLOJİ</h2>
+      <div class="news-grid" id="teknoloji"></div>
+    </section>
+
+    <section class="video-section">
+      <h2>VIDEO HABER</h2>
+      <div class="video-grid">
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/9bZkp7q19f0" allowfullscreen></iframe>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SIDEBAR -->
+  <aside>
+    <h3>Trend Haberler</h3>
+    <ul id="trendList"></ul>
+  </aside>
+
+</div>
+
+<footer>
+  © 2026 Global Haber | Tüm Hakları Saklıdır
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+<section class="slider">
+  <div class="slides">
+    <div class="slide active">SON DAKİKA: Ekonomi Zirvesi Başladı</div>
+    <div class="slide">Teknoloji Devi Yeni Modeli Tanıttı</div>
+    <div class="slide">Spor Finali Rekor Kırdı</div>
+  </div>
+</section>
+
+<div class="top-controls">
+  <input type="text" id="searchInput" placeholder="Haber ara...">
+  <button id="darkToggle">🌙</button>
+</div>
+
+<section class="video-news">
+  <h2>Video Haber</h2>
+  <iframe width="100%" height="400"
+    src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+    frameborder="0" allowfullscreen>
+  </iframe>
+</section>
+
+<div class="comments">
+  <input type="text" placeholder="Yorum yaz..." class="commentInput">
+  <button class="commentBtn">Gönder</button>
+  <div class="commentList"></div>
+</div>
